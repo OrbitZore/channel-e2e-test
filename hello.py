@@ -6,3 +6,7 @@ def greet(name: str) -> str:
 
 if __name__ == "__main__":
     print(greet("World"))
+
+def farewell(name: str) -> str:
+    """Return a farewell message."""
+    return f"Goodbye, {name}! See you next time."
